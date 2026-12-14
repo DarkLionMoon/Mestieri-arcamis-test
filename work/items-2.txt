@@ -1,0 +1,26 @@
+artista|Animated Inks (Uncommon)|https://5e.tools/items.html#animated%20inks%20(uncommon)_pugilist2024
+artista|Badge of the Savant|https://5e.tools/items.html#badge%20of%20the%20savant_griffonssaddlebag2
+artista|Calling Quills|https://5e.tools/items.html#calling%20quills_oneshotwondersholidaypack
+artista|Card Sharp's Deck|https://5e.tools/items.html#card%20sharp%27s%20deck_bmt
+artista|Dominic's Field Guide to Language|https://5e.tools/items.html#dominic%27s%20field%20guide%20to%20language_griffonssaddlebag2
+artista|Wind Fan|https://5e.tools/items.html#wind%20fan_xdmg
+falegname|Ambitious Medic's Box|https://5e.tools/items.html#ambitious%20medic%27s%20box_griffonssaddlebag2
+falegname|Babble Pipes|https://5e.tools/items.html#babble%20pipes_oneshotwondersholidaypack
+falegname|Battlement Bow|https://5e.tools/items.html#battlement%20bow_24griffonssaddlebag1
+falegname|Blemished Idol of Good Fortunes|https://5e.tools/items.html#blemished%20idol%20of%20good%20fortunes_au
+falegname|Brooch of Shielding|https://5e.tools/items.html#brooch%20of%20shielding_xdmg
+falegname|Candle of Anti-Light|https://5e.tools/items.html#candle%20of%20anti-light_24griffonssaddlebag1
+falegname|Candleflame Bow|https://5e.tools/items.html#candleflame%20bow_griffonssaddlebag2
+falegname|Familiar Figurine|https://5e.tools/items.html#familiar%20figurine_monstersofdrakkenheim
+falegname|Figurine of Wondrous Power, Silver Raven|https://5e.tools/items.html#figurine%20of%20wondrous%20power%2C%20silver%20raven_xdmg
+falegname|Flashdraw Wand|https://5e.tools/items.html#flashdraw%20wand_foequickstone
+falegname|Ironleaf Oaken Shield|https://5e.tools/items.html#ironleaf%20oaken%20shield_24griffonssaddlebag1
+falegname|Second Fiddle|https://5e.tools/items.html#second%20fiddle_griffonssaddlebag2
+falegname|Vain Virtuoso's Violin|https://5e.tools/items.html#vain%20virtuoso%27s%20violin_griffonssaddlebag2
+falegname|Wand of Dowsing|https://5e.tools/items.html#wand%20of%20dowsing_griffonssaddlebag2
+falegname|Wand of Enthralling|https://5e.tools/items.html#wand%20of%20enthralling_aud
+falegname|Wooden Staff of Warning|https://5e.tools/items.html#wooden%20staff%20of%20warning_xdmg
+meccanico|Arcane Battery|https://5e.tools/items.html#arcane%20battery_nf
+meccanico|Clockwork Earwig|https://5e.tools/items.html#clockwork%20earwig_griffonssaddlebag2
+meccanico|Clockwork Faefly|https://5e.tools/items.html#clockwork%20faefly_24griffonssaddlebag1
+meccanico|Gnashing Key|https://5e.tools/items.html#gnashing%20key_griffonssaddlebag2
