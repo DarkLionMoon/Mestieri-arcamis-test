@@ -22,8 +22,5 @@ jobs:
           git config user.name buffy
           git config user.email noreply@codebuff.com
           git add data/mestieri.js .github/workflows/lighthouse-performance.yml
-          git commit -m "Aggiunge gli oggetti al catalogo"
-          rm -rf work .github/workflows/apply-catalog.yml
-          git add -A
-          git commit -m "Rimuove i file temporanei di importazione"
+          git commit -m "Aggiunge 123 oggetti da crafting con materiali e DT coerenti"
           git push
