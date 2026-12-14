@@ -1,0 +1,16 @@
+name: probe
+on: push
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git config user.name buffy
+          git config user.email noreply@codebuff.com
+          echo ok > push-check.txt
+          git add push-check.txt
+          git commit -m "push check"
+          git push
